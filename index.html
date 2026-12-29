@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#111326">
+  <title>VICE CITY — After Hours</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121326'/%3E%3Ctext x='32' y='48' font-family='Arial Black,Arial' font-weight='900' font-style='italic' font-size='46' text-anchor='middle' fill='%23ff5caa'%3EV%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game" class="intro"><canvas id="world"></canvas>
+    <div class="vignette"></div>
+    <header class="topbar"><div class="brand"><span class="brand-mark">V</span><div><strong>VICE CITY</strong><small>AFTER HOURS</small></div></div><div class="top-center"><span class="live-dot"></span> <span id="district">OCEAN DRIVE</span><i></i><span id="clock">19:42</span></div><button id="mapToggle" class="icon-button" aria-label="Toggle map">⌖</button></header>
+    <section class="mission-card"><div class="mission-label"><span class="mission-icon">✦</span> CURRENT JOB <span class="job-number">01 / 03</span></div><h1 id="missionTitle">A LITTLE PICKUP</h1><p id="missionText">Head to the pink marker and collect the package.</p><div class="mission-progress"><span id="progressFill"></span></div><div class="mission-foot"><span id="missionStep">STEP 01 — THE MEET</span><span class="cash">+$<b id="reward">250</b></span></div></section>
+    <div class="location"><span class="location-pin">⌖</span><div><b id="locationName">OCEAN DRIVE</b><small>VICE CITY, LEONIDA</small></div></div>
+    <div class="objective-tag" id="objectiveTag"><span class="objective-dot"></span><span id="objectiveDistance">MEET POINT · 120 M</span></div>
+    <div class="vehicle-hud" id="vehicleHud"><div class="speed"><b id="speedValue">000</b><small>MPH</small></div><div class="vehicle-line"><span id="vehicleName">DELUXO GT</span><div class="fuel-track"><i></i></div></div></div>
+    <div class="lower-left"><div class="minimap-wrap"><canvas id="minimap" width="190" height="190"></canvas><div class="map-north">N</div><div class="map-player">▲</div></div><div class="cash-display"><small>CASH</small><b>$<span id="cashValue">2,450</span></b></div></div>
+    <div class="interaction" id="interaction"><kbd>E</kbd><span>GET IN <b>DELUXO GT</b></span></div>
+    <div class="toast" id="toast"></div>
+    <div class="controls-hint"><span>W A S D</span> MOVE <i></i><span>SHIFT</span> SPRINT <i></i><span>E</span> INTERACT <i></i><span>M</span> MAP <i></i><span>ESC</span> PAUSE</div>
+    <div class="mobile-controls" id="mobileControls"><div class="stick" id="stick"><div></div></div><button id="actionBtn">E</button><button id="sprintBtn">↗</button></div>
+    <div class="start-overlay" id="startOverlay"><div class="start-panel"><div class="start-kicker">A FAN-MADE OPEN CITY EXPERIENCE</div><div class="start-logo">VICE<br><span>CITY</span></div><p>Neon nights. Open roads.<br>Your story starts at sunset.</p><button id="startButton">ENTER THE CITY <span>→</span></button><div class="start-note">BEST PLAYED FULL SCREEN · WASD TO MOVE</div></div><div class="start-side"><span>LEONIDA STATE</span><b>25°46' N<br>80°12' W</b></div></div>
+    <div class="map-overlay" id="mapOverlay"><div class="map-card"><button id="closeMap">×</button><small>VICE CITY · LEONIDA</small><h2>THE CITY IS YOURS.</h2><canvas id="bigMap" width="600" height="600"></canvas><div class="map-legend"><span><i class="pink"></i> MEET POINT</span><span><i class="gold"></i> DESTINATION</span><span><i class="blue"></i> YOU ARE HERE</span><span><i class="shop"></i> SUNSET GOODS</span></div></div></div>
+    <div class="pause-label" id="pauseLabel">PAUSED <small>CLICK TO RETURN</small></div>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
